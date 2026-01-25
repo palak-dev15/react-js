@@ -19,12 +19,14 @@ body{
   display: flex;
   flex-wrap: wrap;
   padding: 20px;
-  gap: 20px;
+  gap: 35px;
+  /* align-items: center; */
+  justify-content: center;
 }
 
 .card {
   width: 310px;
-  border: 1px solid white;
+  border: 2px solid white;
   border-radius: 10px;
   padding: 20px;
   text-align: center;
@@ -37,7 +39,6 @@ body{
    display: -webkit-box;
   -webkit-line-clamp: 2;   /* number of lines */
   -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .card button {
