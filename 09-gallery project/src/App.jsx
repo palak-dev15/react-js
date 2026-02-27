@@ -20,14 +20,17 @@ const App = () => {
 
   if (userData.length>0){
     printUserData = userData.map(function(elem,idx){
-      return <div>
+     
+     return <div key={idx}>
+       <a href={elem.url} target="_blank" rel="noopener noreferrer">
         <div className='h-50 w-60 bg-white'>
         <img className= 'h-full w-full object-cover' key={idx} src={elem.download_url} alt="" />
         </div>
-        <h2 className='text-lg font-semibold'>{elem.author}</h2>
+        <h2 className='text-lg font-semibold'>{elem.author}</h2> </a> 
       </div>
     })
   }
+   
 
 
   return (
@@ -43,7 +46,7 @@ const App = () => {
       }}>
          Prev 
       </button>
-      
+      <h4>Page {index}</h4>
       <button
       className='bg-yellow-500 px-3 py-2 text-white cursor-pointer hover:bg-yellow-600 active:scale-95 text-sm rounded-xl'
       onClick={()=> {
